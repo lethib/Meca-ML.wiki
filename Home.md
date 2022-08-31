@@ -20,11 +20,11 @@ This folder contains the scripts to plot fy values versus the atoms id. It was m
 
 ## pot-comparaison
 
-This folder is mainly about the section 4 of the [report](rapport_V1.pdf). We compare 3 different potentials with their mechanical constants. Each potential has its own folder that contains **lammps input files** to run a simple molecular dynamic simulation which is a relaxation. 
+This folder is mainly about the section 4 of the [report](https://github.com/lethib/Meca-ML/blob/main/rapport_V1.pdf). We compare 3 different potentials with their mechanical constants. Each potential has its own folder that contains **lammps input files** to run a simple molecular dynamic simulation which is a relaxation. 
 
 The `data.py` and `graph.py` files are used to compare the atomic energy versus the atomic volume of each potentials. Everything is detailed in the `comparaison.ipynb` notebook (in French).
 
-The [calc_elastic_const](https://gitlab.ensimag.fr/mrozt/meca-ml/-/tree/main/pot-comparaison/calc_elastic_const) folder contains scripts that must be used to calculate those mechanical constants. So to calculate them for each potential, it is necessary to put the `dump.file` (the LAMMPS output file) inside the [calc_elastic_const](https://gitlab.ensimag.fr/mrozt/meca-ml/-/tree/main/pot-comparaison/calc_elastic_const) folder. *It might be necessary to modify the `.mod` file for each potential.*
+The [calc_elastic_const](https://github.com/lethib/Meca-ML/tree/main/pot-comparaison/calc_elastic_const) folder contains scripts that must be used to calculate those mechanical constants. So to calculate them for each potential, it is necessary to put the `dump.file` (the LAMMPS output file) inside the [calc_elastic_const](https://github.com/lethib/Meca-ML/tree/main/pot-comparaison/calc_elastic_const) folder. *It might be necessary to modify the `.mod` file for each potential.*
 
 **The Machine-Learning Potential must be initiazed (`kim init ...`) for each tests ! So the `displace.mod` file must be modify.**
 
@@ -32,4 +32,4 @@ Finally, the `run-elastic-kim.sh` is the script file with the correct LAMMPS com
 
 ## pyy-vs-ly
 
-This folder contains the scripts to plot pyy (average pressure along the y axis) values versus ly (box elongation along the y axis) values. Read the [`code_explanation.ipynb`](https://gitlab.ensimag.fr/mrozt/meca-ml/-/blob/main/pyy-vs-ly/code_explanation.ipynb) notebook for further explanations.
+This folder contains the scripts to plot pyy (average pressure along the y axis) values versus ly (box elongation along the y axis) values. Read the [`code_explanation.ipynb`](https://github.com/lethib/Meca-ML/blob/main/pyy-vs-ly/code_explanation.ipynb) notebook for further explanations.
