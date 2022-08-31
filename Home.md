@@ -12,7 +12,7 @@ Each folder contains a **jupyter notebook** that explains in more details the `p
 
 ## avg_yy_strain-vs-separation
 
-This folder contains the scripts to plot the average yy strain versus separation for a crack. Ploting this graph was the first idea that we had to identify the parameters that we have to study. We defined a little box at the tip of the virtual crack zone and the idea was to observe the results of the strain with the box elongation. Read the [`code_explanation.ipynb`](https://gitlab.ensimag.fr/mrozt/meca-ml/-/blob/main/avg_yy_strain-vs-separation/code_explanation.ipynb) notebook for further explanations.
+This folder contains the scripts to plot the average yy strain versus separation for a crack. Ploting this graph was the first idea that we had to identify the parameters that we have to study. We defined a little box at the tip of the virtual crack zone and the idea was to observe the results of the strain with the box elongation. Read the [`code_explanation.ipynb`](https://github.com/lethib/Meca-ML/avg_yy_strain-vs-separation/code_explanation.ipynb) notebook for further explanations.
 
 ## fy-vs-i_atoms
 
